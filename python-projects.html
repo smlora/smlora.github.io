@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Projects | Steven Lora Portfolio</title>
+    <meta name="description" content="Python Data Science Projects by Steven Lora">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-hero {
+            padding: 100px 0 60px;
+            background-color: var(--bg-alt);
+            text-align: center;
+        }
+
+        .project-section-title {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border);
+            margin-top: 4rem;
+        }
+
+        .project-list-item {
+            display: flex;
+            gap: 2rem;
+            background-color: var(--bg-card);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .project-list-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--primary);
+        }
+
+        .project-thumb {
+            width: 250px;
+            flex-shrink: 0;
+            background-color: var(--bg-alt);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-light);
+        }
+
+        .project-details {
+            flex-grow: 1;
+        }
+
+        .project-details h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-tags {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .tech-tag {
+            font-size: 0.75rem;
+            background-color: rgba(37, 99, 235, 0.1);
+            color: var(--primary);
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .project-list-item {
+                flex-direction: column;
+            }
+
+            .project-thumb {
+                width: 100%;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Steven<span>Lora</span></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#projects">Back to Projects</a></li>
+                    <li><a href="#contact" class="btn">Contact Me</a></li>
+                </ul>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="subtitle">Portfolio Repository</span>
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Python Projects</h1>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--text-light); font-size: 1.1rem;">
+                A comprehensive collection of my work in Data Logic, Optimization, Visualization, and Artificial
+                Intelligence.
+            </p>
+        </div>
+    </section>
+
+    <section style="padding: 40px 0 80px;">
+        <div class="container">
+
+            <!-- SECTION 1: Data Structures & Algorithms -->
+            <div id="algorithms">
+                <h2 class="project-section-title">Data Structures & Algorithms</h2>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-gamepad"></i></div>
+                    <div class="project-details">
+                        <h3>RPG Game Demo (OOP Principles)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OOP</span>
+                            <span class="tech-tag">Classes</span>
+                        </div>
+                        <p>A playable demo simulating a video game character logic. The character manages statefulness
+                            including Health, Magic, and Inventory (Potions). Demonstrates object-oriented design
+                            patterns, encapsulation, and method interaction to dynamically modify character stats.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/rpg_game.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/rpg_game.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 2: Data Visualization -->
+            <div id="visualization">
+                <h2 class="project-section-title">Data Visualization</h2>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-chart-pie"></i></div>
+                    <div class="project-details">
+                        <h3>Special Ed Funding & Outcomes</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">EDA</span>
+                        </div>
+                        <p><strong>Hypothesis:</strong> Enrollment of children with disabilities differs significantly
+                            across states and disability categories, indicating varying levels of accessibility and
+                            support within special education programs.</p>
+                        <p><strong>Project Overview:</strong> This project analyzes the 2022-2023 IDEA Section 618 Child
+                            Count dataset to explore enrollment patterns, demographics, and service distribution. The
+                            objective is to identify states with the largest served populations and reveal gaps in
+                            inclusion.</p>
+                        <p><strong>Key Visualizations:</strong></p>
+                        <ul
+                            style="list-style-type: disc; margin-left: 1.5rem; margin-bottom: 1rem; color: var(--text-light); font-size: 0.95rem;">
+                            <li><strong>Choropleth maps:</strong> Geographic variation in students served under IDEA
+                                Part B.</li>
+                            <li><strong>Stacked bar charts:</strong> Comparison of educational environments across
+                                disability types.</li>
+                            <li><strong>Box plots:</strong> Distribution of enrollment rates and statistical outliers.
+                            </li>
+                            <li><strong>Bubble charts:</strong> Relationships between inclusion rates, total enrollment,
+                                and region.</li>
+                            <li><strong>Heatmaps:</strong> Demographic representation by race, gender, and disability.
+                            </li>
+                        </ul>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/special_ed.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/special_ed.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 3: Optimization -->
+            <div id="optimization">
+                <h2 class="project-section-title">Optimization</h2>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-calculator"></i></div>
+                    <div class="project-details">
+                        <h3>Production Planning (Linear Programming)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">SciPy</span>
+                            <span class="tech-tag">Optimization</span>
+                            <span class="tech-tag">Sensitivity Analysis</span>
+                        </div>
+                        <p><strong>Goal:</strong> Minimize production and outsourcing costs for 5 product types while
+                            meeting retailer demand under capacity constraints.</p>
+                        <p><strong>Description:</strong> Formulated a Linear Programming model to optimize resource
+                            allocation (machining, assembly, finishing). Balanced in-house production with outsourcing
+                            to satisfy contractual obligations. Conducted sensitivity analysis to identify process
+                            bottlenecks and capacity improvements.</p>
+                        <p><strong>Results:</strong> Determined the optimal production schedule to minimize total costs
+                            and provided strategic recommendations for capacity expansion.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/optimization_lp.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/optimization_lp.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 4: Machine Learning -->
+            <div id="ml">
+                <h2 class="project-section-title">Machine Learning</h2>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-tree"></i></div>
+                    <div class="project-details">
+                        <h3>Quality Control (Decision Trees)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Sklearn</span>
+                            <span class="tech-tag">Classification</span>
+                            <span class="tech-tag">Feature Selection</span>
+                        </div>
+                        <p><strong>Goal:</strong> Improve quality control efficiency by reducing 30 tests to a key
+                            subset while maintaining >96% accuracy in predicting batch quality.</p>
+                        <p><strong>Description:</strong> labeled 5000 batches as "Good" or "Poor" based on defect
+                            counts. Trained a Decision Tree classifier with cross-validation to identify the optimal
+                            number of rules. Analyzed feature importance to eliminate redundant tests.</p>
+                        <p><strong>Results:</strong> Achieved ~97% validation accuracy using only 4 specific tests (down
+                            from 30) and 5 rules. Significantly reduced testing overhead without compromising quality
+                            assurance.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/decision_trees.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/decision_trees.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-users"></i></div>
+                    <div class="project-details">
+                        <h3>Customer Segmentation (Supervised Learning)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Sklearn</span>
+                            <span class="tech-tag">SVC</span>
+                            <span class="tech-tag">Grid Search</span>
+                        </div>
+                        <p><strong>Goal:</strong> Develop a model to classify 5000+ customers into 3 segments (purchase
+                            likelihood) based on 50 potential features.</p>
+                        <p><strong>Description:</strong> Evaluated 12 classifiers (including RF, KNN, MLP) using 5-fold
+                            cross-validation. Identified a subset of 8 relevant features (x46, x6, etc.) to optimize
+                            performance. Fine-tuned a Support Vector Classifier (SVC) with an RBF kernel.</p>
+                        <p><strong>Results:</strong> The tuned SVC model achieved 96.20% validation accuracy. The
+                            solution successfully labeled new unlabeled customer data for targeted marketing.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/customer_segmentation.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/customer_segmentation.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 5: Deep Learning -->
+            <div id="deeplearning">
+                <h2 class="project-section-title">Deep Learning</h2>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-eye"></i></div>
+                    <div class="project-details">
+                        <h3>CIFAR-10 Image Classification (CNN)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">TensorFlow/Keras</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">Deep Learning</span>
+                        </div>
+                        <p><strong>Goal:</strong> Build and train a CNN to classify CIFAR-10 images (60,000 color
+                            images, 10 classes) with >85% validation accuracy.</p>
+                        <p><strong>Description:</strong> Developed in Keras/TensorFlow using data augmentation and
+                            dropout for regularization. The dataset includes airplanes, animals, and vehicles.
+                            Performance metrics were tracked throughout 40 epochs.</p>
+                        <p><strong>Results:</strong> Achieved over 85% validation accuracy. Model architecture and
+                            evaluation metrics are documented in the notebook.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/cnn_cifar10.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/cnn_cifar10.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-magic"></i></div>
+                    <div class="project-details">
+                        <h3>Fashion MNIST Image Generator (CGAN)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">TensorFlow/Keras</span>
+                            <span class="tech-tag">Generative AI</span>
+                            <span class="tech-tag">Conditional GAN</span>
+                        </div>
+                        <p><strong>Goal:</strong> Train a Conditional GAN to generate realistic grayscale fashion items
+                            (trousers, pullovers, sneakers) conditioned on class labels.</p>
+                        <p><strong>Description:</strong> Focused on generative modeling using Keras/TensorFlow. Both
+                            generator and discriminator received class labels to guide image creation. The model learned
+                            to produce visually coherent images aligned with specific categories.</p>
+                        <p><strong>Results:</strong> Successfully generated class-specific images with clear
+                            differentiation. Notebook includes generated image grids and training progression.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/cgan_fashion_mnist.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/cgan_fashion_mnist.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-list-item">
+                    <div class="project-thumb"><i class="fas fa-comment-alt"></i></div>
+                    <div class="project-details">
+                        <h3>IMDB Sentiment Analysis & Text Gen (LSTM & GPT-2)</h3>
+                        <div class="tech-tags">
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">LSTM</span>
+                            <span class="tech-tag">GPT-2</span>
+                        </div>
+                        <p><strong>Goal:</strong> Classify movie reviews using Bidirectional LSTM and fine-tune GPT-2 to
+                            generate realistic, positively-biased reviews.</p>
+                        <p><strong>Description:</strong> Explores sentiment classification and generative text modeling.
+                            A bidirectional LSTM was trained for binary classification. GPT-2 was fine-tuned to generate
+                            positive reviews, which were then validated by the classifier.</p>
+                        <p><strong>Results:</strong> The LSTM achieved strong classification performance. The fine-tuned
+                            GPT-2 generated coherent positive reviews successfully identified by the classifier,
+                            demonstrating a feedback loop.</p>
+                        <div style="margin-top: 1rem;">
+                            <a href="assets/python/nlp_imdb.html" class="btn btn-outline" target="_blank"
+                                style="margin-right: 0.5rem;"><i class="fas fa-file-code"
+                                    style="margin-right:0.5rem"></i> View Case Study</a>
+                            <a href="assets/python/nlp_imdb.ipynb" class="btn btn-outline" download><i
+                                    class="fas fa-download" style="margin-right:0.5rem"></i> Download Notebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: var(--bg-alt); padding: 60px 0;">
+        <div class="container" style="text-align: center;">
+            <h2>Contact Me</h2>
+            <a href="mailto:steven.lora@gmail.com" class="btn">Get in Touch</a>
+        </div>
+    </section>
+
+    <div style="text-align: center; padding: 2rem 0; color: var(--text-light); font-size: 0.9rem;">
+        &copy; 2026 Steven Lora. All Rights Reserved.
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
